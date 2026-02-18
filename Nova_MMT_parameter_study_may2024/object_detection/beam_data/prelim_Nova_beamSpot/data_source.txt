@@ -1,0 +1,7 @@
+Sensor: SN1078710
+Channel: TX10
+Date: 1/22/2024
+
+Collected using 16-bit FLIR camera
+Wall distance = 5.87m
+each pixel = 0.002584 degrees (0.2647 mm)

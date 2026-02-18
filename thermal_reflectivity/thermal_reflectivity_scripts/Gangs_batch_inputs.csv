@@ -1,0 +1,17 @@
+inputs,TD
+"python thermal_tool.py  -x -150 -z 250 -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data""  ""\\10.11.0.11\share\Gang\Nova\Nova-B3\Nova B3-thermal-data\1098604_thermalRefl_FW312023-Mid-gain_20240905-2036""",40
+"python thermal_tool.py  -x 0 -z -300 -w 300 -g 300 -t 2 -c 10 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098606_thermalRefl_FW312023-Mid-gain_20240904-1957""",
+"python thermal_tool.py  -x 0 -z -0 -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098606_thermalRefl_FW312023-Mid-gain_20240905-0954""",3
+"python thermal_tool.py  -x -50 -z 50 -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098606_thermalRefl_FW312023-Mid-gain_20240904-1753""  ",
+"python thermal_tool.py  -x -50 -z -100 -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098606_thermalRefl_FW312023-Mid-gain_20240905-1132""",9
+"python thermal_tool.py  -x -50 -z -100 -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098604_thermalRefl_FW312023-Mid-gain_20240905-1313""",9
+"python thermal_tool.py  -x -50 -z -100 -w 300 -g 300 -t 2 -c 10 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098604_thermalRefl_FW312023-Mid-gain_20240905-1456_NOTtx38BUTtx34""",9
+"python thermal_tool.py  -x -50 -z -100 -w 300 -g 300 -t 2 -c 10 -d 3 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098604_thermalRefl_FW312023-Mid-gain_20240905-1624_NOT9mBUT3m""",3
+"python thermal_tool.py  -x -50 -z -100 -w 300 -g 300 -t 2 -c 14 -d 3 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098604_thermalRefl_FW312023-Mid-gain_20240905-1751""",3
+"python thermal_tool.py  -x -100 -z 200 -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098611_thermalRefl_FW312023-Mid-gain_20240905-1941""",40
+"python thermal_tool.py  -x -100 -z 200 -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098609_thermalRefl_FW312023-Mid-gain_20240905-2130""  ",40
+"python thermal_tool.py  -x -100 -z -200 -w 300 -g 300 -t 2 -c 10 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098604_thermalRefl_FW312023-Mid-gain_20240905-2237""             ",40
+"python thermal_tool.py  -x -100 -z -200 -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098609_thermalRefl_FW312023-Mid-gain_20240906-0917""             ",3.4
+" python thermal_tool.py  -x -100 -z -200 -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098611_thermalRefl_FW312023-Mid-gain_20240906-1010""",3.4
+"python thermal_tool.py  -x -30 -z 50  -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098609_thermalRefl_FW312023-Mid-gain_20240906-1112""  ",9
+"python thermal_tool.py  -x 100 -z 50  -w 300 -g 300 -t 2 -c 14 -o ""C:\Users\Gang\Documents\Thermal_data"" ""C:\Users\Gang\Documents\Thermal-pcap\processing\1098611_thermalRefl_FW312023-Mid-gain_20240906-1223""           ",9
